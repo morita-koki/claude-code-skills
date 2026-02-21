@@ -1,0 +1,69 @@
+{
+  "skill_name": "swiftui-hig",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Create a login form for iOS with email and password fields, and a login button",
+      "expected_output": "SwiftUI code for a login form with proper HIG spacing, typography, colors, and accessibility",
+      "files": [],
+      "expectations": [
+        "Uses system font styles (e.g., .font(.body), .font(.headline)) instead of hardcoded sizes",
+        "Uses semantic colors (e.g., Color(.systemBackground), .foregroundStyle(.primary)) instead of hardcoded RGB",
+        "Includes proper spacing using .padding() and VStack/HStack with spacing parameter",
+        "TextField has .textContentType(.emailAddress) and SecureField has .textContentType(.password)",
+        "Includes accessibility labels for interactive elements",
+        "Button uses .buttonStyle(.borderedProminent) or similar system style",
+        "Includes design rationale explaining layout, typography, and color choices",
+        "Code includes proper SwiftUI struct with View protocol"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Create a product card component that displays a product image, title, price, and rating with stars",
+      "expected_output": "SwiftUI card component with HIG-compliant design",
+      "files": [],
+      "expectations": [
+        "Uses SF Symbol for star rating (e.g., Image(systemName: 'star.fill'))",
+        "Uses system fonts (.font(.headline) for title, .font(.subheadline) or similar for price)",
+        "Uses Color(.secondarySystemBackground) or similar for card background",
+        "Uses .clipShape(RoundedRectangle(cornerRadius:)) for card shape",
+        "Includes proper spacing (8-16pt between elements)",
+        "Uses VStack with alignment and spacing parameters",
+        "Includes accessibility labels for the card and rating",
+        "Design rationale explains why specific spacing and typography choices were made"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Create a settings screen with toggles for 'Enable Notifications', 'Dark Mode', and 'Save Data'",
+      "expected_output": "SwiftUI settings screen using Form with proper sections and toggles",
+      "files": [],
+      "expectations": [
+        "Uses Form with Section for grouping settings",
+        "Uses Toggle with @State binding",
+        "Includes .navigationTitle() for the screen title",
+        "Section includes header and optional footer with explanatory text",
+        "Footer text uses .font(.footnote) or system handles it automatically",
+        "Uses semantic colors for text (.foregroundStyle(.secondary) for footer)",
+        "Includes accessibility labels for toggles if not automatically provided",
+        "Design rationale mentions iOS Form conventions"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Create a user profile screen for macOS showing profile photo, name, email, and an edit button",
+      "expected_output": "SwiftUI profile screen optimized for macOS with HIG compliance",
+      "files": [],
+      "expectations": [
+        "Uses SF Symbol for profile icon (e.g., 'person.circle.fill')",
+        "Uses SF Symbol for edit button (e.g., 'pencil' or 'pencil.circle')",
+        "Uses system font styles (.font(.title) for name, .font(.body) for email)",
+        "Uses semantic colors (.foregroundStyle(.secondary) for email)",
+        "Includes proper spacing (16-24pt between elements)",
+        "Platform consideration mentions macOS (e.g., click targets, layout choices)",
+        "Includes accessibility labels for interactive elements",
+        "Design rationale explains macOS-specific choices or differences from iOS"
+      ]
+    }
+  ]
+}
